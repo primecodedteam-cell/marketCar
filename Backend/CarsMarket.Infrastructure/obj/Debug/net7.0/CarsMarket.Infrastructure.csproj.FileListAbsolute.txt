@@ -1,0 +1,17 @@
+C:\Users\AHMAD KASSHA\Documents\GitHub\marketCar\Backend\CarsMarket.Infrastructure\bin\Debug\net7.0\CarsMarket.Infrastructure.deps.json
+C:\Users\AHMAD KASSHA\Documents\GitHub\marketCar\Backend\CarsMarket.Infrastructure\bin\Debug\net7.0\CarsMarket.Infrastructure.dll
+C:\Users\AHMAD KASSHA\Documents\GitHub\marketCar\Backend\CarsMarket.Infrastructure\bin\Debug\net7.0\CarsMarket.Infrastructure.pdb
+C:\Users\AHMAD KASSHA\Documents\GitHub\marketCar\Backend\CarsMarket.Infrastructure\bin\Debug\net7.0\CarsMarket.Application.dll
+C:\Users\AHMAD KASSHA\Documents\GitHub\marketCar\Backend\CarsMarket.Infrastructure\bin\Debug\net7.0\CarsMarket.Domain.dll
+C:\Users\AHMAD KASSHA\Documents\GitHub\marketCar\Backend\CarsMarket.Infrastructure\bin\Debug\net7.0\CarsMarket.Application.pdb
+C:\Users\AHMAD KASSHA\Documents\GitHub\marketCar\Backend\CarsMarket.Infrastructure\bin\Debug\net7.0\CarsMarket.Domain.pdb
+C:\Users\AHMAD KASSHA\Documents\GitHub\marketCar\Backend\CarsMarket.Infrastructure\obj\Debug\net7.0\CarsMarket.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\AHMAD KASSHA\Documents\GitHub\marketCar\Backend\CarsMarket.Infrastructure\obj\Debug\net7.0\CarsMarket.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AHMAD KASSHA\Documents\GitHub\marketCar\Backend\CarsMarket.Infrastructure\obj\Debug\net7.0\CarsMarket.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\AHMAD KASSHA\Documents\GitHub\marketCar\Backend\CarsMarket.Infrastructure\obj\Debug\net7.0\CarsMarket.Infrastructure.AssemblyInfo.cs
+C:\Users\AHMAD KASSHA\Documents\GitHub\marketCar\Backend\CarsMarket.Infrastructure\obj\Debug\net7.0\CarsMarket.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\AHMAD KASSHA\Documents\GitHub\marketCar\Backend\CarsMarket.Infrastructure\obj\Debug\net7.0\CarsMarket.Infrastructure.csproj.CopyComplete
+C:\Users\AHMAD KASSHA\Documents\GitHub\marketCar\Backend\CarsMarket.Infrastructure\obj\Debug\net7.0\CarsMarket.Infrastructure.dll
+C:\Users\AHMAD KASSHA\Documents\GitHub\marketCar\Backend\CarsMarket.Infrastructure\obj\Debug\net7.0\refint\CarsMarket.Infrastructure.dll
+C:\Users\AHMAD KASSHA\Documents\GitHub\marketCar\Backend\CarsMarket.Infrastructure\obj\Debug\net7.0\CarsMarket.Infrastructure.pdb
+C:\Users\AHMAD KASSHA\Documents\GitHub\marketCar\Backend\CarsMarket.Infrastructure\obj\Debug\net7.0\ref\CarsMarket.Infrastructure.dll

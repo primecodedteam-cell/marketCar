@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v7.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v7.0": {
+      "CarsMarket.Application/1.0.0": {
+        "dependencies": {
+          "CarsMarket.Domain": "1.0.0"
+        },
+        "runtime": {
+          "CarsMarket.Application.dll": {}
+        }
+      },
+      "CarsMarket.Domain/1.0.0": {
+        "runtime": {
+          "CarsMarket.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CarsMarket.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CarsMarket.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

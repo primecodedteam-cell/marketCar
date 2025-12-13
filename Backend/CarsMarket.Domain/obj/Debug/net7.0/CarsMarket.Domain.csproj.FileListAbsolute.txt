@@ -1,0 +1,12 @@
+C:\Users\AHMAD KASSHA\Documents\GitHub\marketCar\Backend\CarsMarket.Domain\bin\Debug\net7.0\CarsMarket.Domain.deps.json
+C:\Users\AHMAD KASSHA\Documents\GitHub\marketCar\Backend\CarsMarket.Domain\bin\Debug\net7.0\CarsMarket.Domain.dll
+C:\Users\AHMAD KASSHA\Documents\GitHub\marketCar\Backend\CarsMarket.Domain\bin\Debug\net7.0\CarsMarket.Domain.pdb
+C:\Users\AHMAD KASSHA\Documents\GitHub\marketCar\Backend\CarsMarket.Domain\obj\Debug\net7.0\CarsMarket.Domain.csproj.AssemblyReference.cache
+C:\Users\AHMAD KASSHA\Documents\GitHub\marketCar\Backend\CarsMarket.Domain\obj\Debug\net7.0\CarsMarket.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AHMAD KASSHA\Documents\GitHub\marketCar\Backend\CarsMarket.Domain\obj\Debug\net7.0\CarsMarket.Domain.AssemblyInfoInputs.cache
+C:\Users\AHMAD KASSHA\Documents\GitHub\marketCar\Backend\CarsMarket.Domain\obj\Debug\net7.0\CarsMarket.Domain.AssemblyInfo.cs
+C:\Users\AHMAD KASSHA\Documents\GitHub\marketCar\Backend\CarsMarket.Domain\obj\Debug\net7.0\CarsMarket.Domain.csproj.CoreCompileInputs.cache
+C:\Users\AHMAD KASSHA\Documents\GitHub\marketCar\Backend\CarsMarket.Domain\obj\Debug\net7.0\CarsMarket.Domain.dll
+C:\Users\AHMAD KASSHA\Documents\GitHub\marketCar\Backend\CarsMarket.Domain\obj\Debug\net7.0\refint\CarsMarket.Domain.dll
+C:\Users\AHMAD KASSHA\Documents\GitHub\marketCar\Backend\CarsMarket.Domain\obj\Debug\net7.0\CarsMarket.Domain.pdb
+C:\Users\AHMAD KASSHA\Documents\GitHub\marketCar\Backend\CarsMarket.Domain\obj\Debug\net7.0\ref\CarsMarket.Domain.dll
