@@ -1,0 +1,17 @@
+{
+  "appName": "Cars Market",
+  "login": "Login",
+  "register": "Register",
+  "email": "Email Address",
+  "password": "Password",
+  "home": "Home",
+  "search": "Search",
+  "favorites": "Favorites",
+  "profile": "Profile",
+  "settings": "Settings",
+  "language": "Language",
+  "theme": "Theme",
+  "darkMode": "Dark Mode",
+  "lightMode": "Light Mode",
+  "changeLanguage": "Change Language"
+}

@@ -1,0 +1,17 @@
+{
+  "appName": "سوق السيارات",
+  "login": "تسجيل الدخول",
+  "register": "إنشاء حساب",
+  "email": "البريد الإلكتروني",
+  "password": "كلمة المرور",
+  "home": "الرئيسية",
+  "search": "بحث",
+  "favorites": "المفضلة",
+  "profile": "حسابي",
+  "settings": "الإعدادات",
+  "language": "اللغة",
+  "theme": "المظهر",
+  "darkMode": "الوضع الداكن",
+  "lightMode": "الوضع الفاتح",
+  "changeLanguage": "تغيير اللغة"
+}
